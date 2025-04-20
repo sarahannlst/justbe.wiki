@@ -1,4 +1,4 @@
-![logo](https://github.com/user-attachments/assets/1945cac6-6951-4d31-833d-ee596495d1eb)
+<img src="https://github.com/user-attachments/assets/b68d168e-090e-4923-8fc8-ad49e8862f83" width="120">
 
 ## Welcome to our team's wiki! 
 We're so excited to introduce you to our project! ⚕️
